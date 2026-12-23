@@ -10,6 +10,9 @@ A curated collection of CLI tools, utilities, and projects built with the **[Mor
 ### System Monitoring
 - **[mrglances](https://github.com/madnaen/mrglances)** — Lightweight native system monitor inspired by `glances`, written **100% in Mora** (89 KB binary, ~3.03 ms startup vs ~530 ms for Python `glances 5.0.0`).
 
+### AI & Memory
+- **[Memora](https://github.com/MuaraAI/memora)** *(by MuaraAI)* — Always-on AI Second Brain compatible with Mem0 API patterns, written 100% in Mora (single native binary, REST API, Web Dashboard, OpenAPI 3.0.3, 14 MCP tools).
+
 ### Media & Downloaders
 - **[Mediora](https://github.com/MuaraAI/mediora)** *(by MuaraAI)* — Native media downloader & extractor written 100% in Mora, inspired by `yt-dlp`.
 
