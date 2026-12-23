@@ -11,7 +11,7 @@ A curated collection of CLI tools, utilities, and projects built with the **[Mor
 - **[mrglances](https://github.com/madnaen/mrglances)** — Lightweight native system monitor inspired by `glances`, written **100% in Mora** (89 KB binary, ~3.03 ms startup vs ~530 ms for Python `glances 5.0.0`).
 
 ### Media & Downloaders
-- **Mediora** *(by MuaraAI)* — Native media downloader & extractor written 100% in Mora, inspired by `yt-dlp`.
+- **[Mediora](https://github.com/MuaraAI/mediora)** *(by MuaraAI)* — Native media downloader & extractor written 100% in Mora, inspired by `yt-dlp`.
 
 ### Core Language
 - **[Mora](https://github.com/MuaraAI/Mora)** — The Mora AI-First systems, CLI/daemon, and backend programming language (`.mr`), including the self-hosting `morac` compiler.
